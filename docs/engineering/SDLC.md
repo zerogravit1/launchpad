@@ -47,6 +47,14 @@ All engineering participants, including the human owner and agents, share respon
 
 A conversation may be used to discover, refine or challenge engineering knowledge, but it must not become the sole authoritative source of an approved engineering decision.
 
+Authoritative documentation shall represent the current approved state of engineering knowledge.
+
+Pull requests, issue discussions, commit history and conversations provide provenance for decisions but must not be required to reconstruct current requirements, engineering standards, product intent or operating procedures.
+
+When an approved decision modifies existing authoritative knowledge, update the appropriate source and preserve references to the supporting decision where useful.
+
+Agents should consult historical records when investigating rationale, regressions or evidence, not as a routine prerequisite for discovering current instructions.
+
 ## Participants
 
 | Participant | Responsibility and authority |
