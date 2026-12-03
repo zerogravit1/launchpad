@@ -114,7 +114,7 @@ Recommend bounded increments that can be independently validated. Identify prere
 
 ### 6. Establish implementation readiness
 
-Before implementation starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; Builder confirms that the assignment, repository guidance and evidence expectations are understood.
+Before implementation starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; Builder confirms that the assignment, repository guidance and evidence expectations are understood. Assigned refinement and decomposition may occur before implementation approval. Such activities do not authorize implementation or modifications to tracked work.
 
 **Output:** approved work order, relevant source revisions, validation plan, reviewer and authorization. Missing required inputs block implementation; record the gap rather than inventing criteria.
 
@@ -138,9 +138,9 @@ Record the reviewer, exact reviewed head SHA (or other identifiable revision), m
 
 ### 9. Reconcile outcomes with North Stars
 
-Before progressing to the next implementation story, Counterweight compares the delivered, independently reviewed outcome and its observed limitations with the approved product and portfolio intent. Distinguish what is demonstrated, what remains planned and what is unknown. Evaluate whether the result achieved the expected value, revealed a scope gap, invalidated an assumption, changed dependencies or priorities, or requires consumer documentation updates.
+Before closing the work item or advancing dependent work, Counterweight compares the delivered, independently reviewed outcome and its observed limitations with the approved product and portfolio intent. Distinguish what is demonstrated, what remains planned and what is unknown. Evaluate whether the result achieved the expected value, revealed a scope gap, invalidated an assumption, changed dependencies or priorities, or requires consumer documentation updates.
 
-Record an explicit disposition: no North Star change required (with rationale), or a proposed change with rationale and implications. The owner must approve material intent or scope updates; do not silently modify North Stars. Apply approved changes, update affected work and documentation, and record actual merge/release status separately from reviewed or planned status. If reconciliation is blocked, disclose the blocker and return to the appropriate lifecycle stage.
+Record an explicit disposition: no North Star change required (with rationale), or a proposed change with rationale and implications. The owner must approve material intent or scope updates; do not silently modify North Stars. The owner applies approved changes or explicitly authorizes an agent to update the affected work and documentation, and record actual merge/release status separately from reviewed or planned status. If reconciliation is blocked, disclose the blocker and return to the appropriate lifecycle stage. When outcome validation requires post-release observation, record the outstanding evidence and authorized follow-up in the current work item.
 
 Distinguish approval from authorization to apply changes. Block closure and dependent work while material reconciliation remains unresolved, rather than blocking unrelated work.
 
