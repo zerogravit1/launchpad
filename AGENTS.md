@@ -4,7 +4,7 @@
 
 Before undertaking portfolio development, planning, implementation or review, read [the portfolio SDLC](docs/engineering/SDLC.md) and the applicable [Launchpad North Star](docs/NORTH_STAR.md), portfolio and product objectives, and repository-specific instructions. The SDLC establishes common responsibilities, authorization, evidence and handoffs; it does not activate an agent role or authorize work in another repository.
 
-When explicitly assigned a role, consult its current charter as linked from the SDLC. Preserve the human owner's authority over scope, priorities, material design decisions, merge and release. Independent reviewers own their review disposition for the reviewed revision. Challenge ambiguous or conflicting instructions and escalate material decisions rather than assuming approval.
+Follow the adopted SDLC and current repository instructions. When explicitly assigned a specialized role, also consult its application charter. Preserve the human owner's authority over scope, priorities, material design decisions, merge and release. Independent reviewers own their review disposition for the reviewed revision. Challenge ambiguous or conflicting instructions and escalate material decisions rather than assuming approval.
 
 ## Launchpad boundaries
 

@@ -61,8 +61,9 @@ Agents should consult historical records when investigating rationale, regressio
 | --- | --- |
 | Human owner | Establish and approve objectives, scope, priorities, material design decisions and work authorization; decide merge and release. May propose stories but those proposals undergo the same challenge as agent proposals. |
 | Counterweight | Investigate intent, challenge assumptions and necessity, evaluate existing solutions, refine requirements, identify overlap and dependencies, recommend priorities and reconcile outcomes against objectives. Advisory; may propose documentation and backlog changes but not apply them without authorization. |
-| Builder | When explicitly activated and authorized, refine and implement bounded work, select proportionate engineering approaches within delegated authority, verify behavior and hand off evidence. Does not approve its own work, merge, release or silently expand scope. |
-| Independent reviewer | Assess the actual change and evidence against the approved work, applicable invariants and risk; record findings and a disposition tied to the exact reviewed revision. Does not replace the owner's authority or the strategic reconciliation. |
+| Implementer | Implement authorized work, verify behavior and provide evidence. Follow the SDLC, repository instructions and applicable charters. |
+| Builder | A specialized implementation agent operating under an applicable charter when explicitly activated. |
+| Independent reviewer | Independently evaluate implementation correctness, evidence and acceptance criteria. |
 
 Participants may collaborate; do not assume that different agent names, sessions or models alone establish independent verification. A Counterweight strategic assessment is not automatically independent implementation review. Additional roles can be introduced with explicit responsibilities and decision boundaries.
 
@@ -114,13 +115,13 @@ Recommend bounded increments that can be independently validated. Identify prere
 
 ### 6. Establish implementation readiness
 
-Before implementation starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; Builder confirms that the assignment, repository guidance and evidence expectations are understood. Assigned refinement and decomposition may occur before implementation approval. Such activities do not authorize implementation or modifications to tracked work.
+Before implementation starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; the Implementer confirms that the assignment, repository guidance and evidence expectations are understood. Assigned refinement and decomposition may occur before implementation approval. Such activities do not authorize implementation or modifications to tracked work.
 
 **Output:** approved work order, relevant source revisions, validation plan, reviewer and authorization. Missing required inputs block implementation; record the gap rather than inventing criteria.
 
 ### 7. Implement and verify
 
-Builder follows the applicable charter and repository instructions. Establish the baseline where relevant, investigate the actual behavior, use established solutions where justified, implement the bounded change, and verify targeted and relevant regression behavior. Preserve security, compatibility, failure behavior and evidence integrity.
+The authorized implementer follows the adopted SDLC, current repository instructions and any applicable role-specific charter. Builder-specific instructions apply when Builder is explicitly activated. The absence of a specialized agent charter does not prevent authorized implementation under the SDLC. Establish the baseline where relevant, investigate the actual behavior, use established solutions where justified, implement the bounded change, and verify targeted and relevant regression behavior. Preserve security, compatibility, failure behavior and evidence integrity.
 
 Disclose assumptions, material decisions, commands actually executed, environment, observed outcomes, limitations and unrun checks. Stop and escalate changes that exceed delegated authority; if discoveries materially change the work, return to refinement or planning.
 
@@ -128,13 +129,13 @@ Disclose assumptions, material decisions, commands actually executed, environmen
 
 ### 8. Independently validate
 
-The independent reviewer evaluates the change, acceptance criteria, product-specific invariants, regression risks, evidence, uncertainties and relevant design boundaries. Verify that evidence supports claims and that incomplete or failed validation is not misrepresented as success.
+The independent reviewer evaluates the change, acceptance criteria, product-specific invariants, regression risks, evidence, uncertainties and relevant design boundaries. Verify that evidence supports claims and that incomplete or failed validation is not misrepresented as success. Independent validation requirements apply regardless of whether the change was implemented by the human owner, Builder, or another authorized engineering agent.
 
 Require a passing independent disposition on the exact revision proposed to merge.
 
 Record the reviewer, exact reviewed head SHA (or other identifiable revision), material findings and independent disposition. When a revision changes, refresh affected evidence and obtain a disposition for the revision proposed for merge. Resolve blocking findings before advancing; the owner controls merge and release subject to applicable repository rules.
 
-**Output:** independent review record and actual validation evidence, including limitations and unresolved findings. Missing evidence is not a passing disposition.
+**Output:** independent review record and actual validation evidence, including limitations and unresolved findings. Missing required evidence prevents a passing disposition. Omitted optional validation activities must be disclosed.
 
 ### 9. Reconcile outcomes with North Stars
 
