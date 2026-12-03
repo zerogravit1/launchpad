@@ -1,6 +1,6 @@
 # Portfolio software development lifecycle
 
-**Status:** Proposed v0.1 — subject to human owner approval.
+**Status:** Approved v0.1
 
 ## Purpose and applicability
 
