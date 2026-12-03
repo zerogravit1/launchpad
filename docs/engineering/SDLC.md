@@ -29,6 +29,24 @@ An idea, backlog entry, archived roadmap, conversation or agent recommendation i
 
 Read the current applicable sources at the beginning of an assignment. Record relevant repository revisions or document versions, links and decisions in durable shared records. Where an authoritative source is unavailable, stale or incomplete, disclose that limitation and do not substitute guesses or chat memory for authorization. Do not copy the full SDLC into each repository; link to it and retain local instructions. Reference a reviewed revision when reproducibility matters.
 
+### Documentation and Context Management
+
+All engineering participants, including the human owner and agents, share responsibility for maintaining the accuracy, completeness and accessibility of engineering knowledge.
+
+- Maintain a single authoritative source for each category of engineering knowledge.
+- Apply consistent engineering standards across the portfolio.
+- Extend common standards with product-specific knowledge and constraints rather than duplicating them.
+- Organize documentation according to its intended audience, authority and purpose.
+- Obtain mandatory context and selectively investigate additional information relevant to the assigned work.
+- Identify missing, outdated or contradictory authoritative information rather than silently resolving it through assumptions.
+- Preserve material decisions, assumptions, requirements and evidence independently of conversation history.
+- Maintain bounded objectives for engineering activities and return newly discovered requirements to refinement.
+- Ensure handoffs preserve relevant decisions, evidence, limitations and remaining work.
+- Minimize unnecessary context, duplication and documentation maintenance.
+- Evaluate documentation effectiveness through the ability of an independent engineer or agent to reproduce decisions, resume work and validate outcomes.
+
+A conversation may be used to discover, refine or challenge engineering knowledge, but it must not become the sole authoritative source of an approved engineering decision.
+
 ## Participants
 
 | Participant | Responsibility and authority |
