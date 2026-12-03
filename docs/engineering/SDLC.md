@@ -8,7 +8,7 @@ Develop evidence-driven software validation capabilities through an explicit, re
 
 This process governs portfolio development across Forge, Tun, Atticus, Shipweard and Launchpad when adopted by their engineering participants. It is a contributor process, not a product capability or runtime dependency. Products remain independently usable, testable and releasable.
 
-Scale the depth of investigation, documentation and verification to complexity, uncertainty, risk and investment. Do not bypass material decisions or invent ceremony for routine work.
+Scale the depth of investigation, documentation and verification to complexity, uncertainty, risk and investment. Lifecycle activities may be combined, and existing decisions and evidence reused where applicable, without eliminating their underlying obligations. Preserve scope authorization, independent validation and reconciliation. Do not bypass material decisions or invent ceremony for routine work.
 
 ## Shared knowledge and authority
 
@@ -114,7 +114,7 @@ Recommend bounded increments that can be independently validated. Identify prere
 
 ### 6. Establish implementation readiness
 
-Before Builder starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; Builder confirms that the assignment, repository guidance and evidence expectations are understood.
+Before implementation starts, establish a bounded, approved work order. Use the work-item contract below. Resolve material unknowns, or authorize a bounded investigation with its own outcome and limits. Record which implementation choices are delegated and which require approval. The owner authorizes the work; Builder confirms that the assignment, repository guidance and evidence expectations are understood.
 
 **Output:** approved work order, relevant source revisions, validation plan, reviewer and authorization. Missing required inputs block implementation; record the gap rather than inventing criteria.
 
@@ -130,6 +130,8 @@ Disclose assumptions, material decisions, commands actually executed, environmen
 
 The independent reviewer evaluates the change, acceptance criteria, product-specific invariants, regression risks, evidence, uncertainties and relevant design boundaries. Verify that evidence supports claims and that incomplete or failed validation is not misrepresented as success.
 
+Require a passing independent disposition on the exact revision proposed to merge.
+
 Record the reviewer, exact reviewed head SHA (or other identifiable revision), material findings and independent disposition. When a revision changes, refresh affected evidence and obtain a disposition for the revision proposed for merge. Resolve blocking findings before advancing; the owner controls merge and release subject to applicable repository rules.
 
 **Output:** independent review record and actual validation evidence, including limitations and unresolved findings. Missing evidence is not a passing disposition.
@@ -139,6 +141,8 @@ Record the reviewer, exact reviewed head SHA (or other identifiable revision), m
 Before progressing to the next implementation story, Counterweight compares the delivered, independently reviewed outcome and its observed limitations with the approved product and portfolio intent. Distinguish what is demonstrated, what remains planned and what is unknown. Evaluate whether the result achieved the expected value, revealed a scope gap, invalidated an assumption, changed dependencies or priorities, or requires consumer documentation updates.
 
 Record an explicit disposition: no North Star change required (with rationale), or a proposed change with rationale and implications. The owner must approve material intent or scope updates; do not silently modify North Stars. Apply approved changes, update affected work and documentation, and record actual merge/release status separately from reviewed or planned status. If reconciliation is blocked, disclose the blocker and return to the appropriate lifecycle stage.
+
+Distinguish approval from authorization to apply changes. Block closure and dependent work while material reconciliation remains unresolved, rather than blocking unrelated work.
 
 **Output:** linked reconciliation record, updated evidence and approved documentation/plan changes where applicable. A merged PR by itself is not a completed lifecycle.
 
@@ -165,6 +169,8 @@ A work item is not implementation-ready while material requirements, dependencie
 ## Adoption and process evolution
 
 The initial adoption task is to establish this shared reference and review it with the owner and applicable agents. Each product should reference the approved SDLC from its agent entry point when the owner authorizes adoption; keep local charters and constraints intact. Do not treat publication of this document as a change to another repository's instructions or activation of an agent.
+
+Establish current repository instructions as the authoritative source for the SDLC applicability.
 
 After approval and adoption by participants in the initial review, perform the North Star review before bulk story generation or backlog reconciliation. Do not infer that this document approves any product capability, roadmap expansion or implementation order.
 
