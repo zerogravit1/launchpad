@@ -159,7 +159,7 @@ Before implementation, record:
 - **Intent and value:** problem, intended audience, outcome, relevant product/portfolio North Star reference and justification (including existing-solution assessment when material).
 - **Scope and ownership:** affected repositories, capabilities, dependencies, non-goals, constraints and applicable contracts.
 - **Required behavior:** expected outcomes, meaningful failure or boundary cases, and explicit uncertainty/fallback policy when applicable. Distinguish requirements from implementation suggestions.
-- **Delegated decisions and escalation:** what Builder can decide, material assumptions or unresolved decisions requiring owner input.
+- **Delegated decisions and escalation:** what the Implementer can decide, material assumptions or unresolved decisions requiring owner input.
 - **Acceptance and evidence:** observable pass/fail conditions, relevant baseline, required validation and evidence, prerequisites, limitations and independent reviewer.
 - **Implementation context:** repository/base revision, local instructions and relevant existing regressions or examples.
 
